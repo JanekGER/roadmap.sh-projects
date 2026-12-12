@@ -9,3 +9,6 @@ This repository contains my solutions for the [roadmap.sh](https://roadmap.sh) p
 
 ### Python Projects:
 [Number Guessing Game](https://roadmap.sh/projects/number-guessing-game)
+
+### JavaScript Projects:
+[Greeting builder]
